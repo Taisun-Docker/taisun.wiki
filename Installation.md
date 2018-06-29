@@ -4,8 +4,8 @@ http://taisun.io
 
 #### Please Select your environment below:
 
-[Linux](./Installation/Linux)
+[Linux](./Linux)
 
-[Windows](./Installation/Windows)
+[Windows](./Windows)
 
-[Synology DSM](./Installation/Synology)
+[Synology DSM](./Synology)
