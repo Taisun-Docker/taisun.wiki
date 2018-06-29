@@ -5,20 +5,20 @@ http://taisun.io
 Taisun is an application for a Docker enabled device with an emphasis on providing a web based interface for managing a single server.
 
 [Installation](./Installation)
-  - [Linux](./Installation/Linux)
-  - [Windows](./Installation/Windows)
-  - [Synology DSM](./Installation/Synology)
+  - [Linux](./Linux)
+  - [Windows](./Windows)
+  - [Synology DSM](./Synology)
 
 [Usage](./Usage)
-  - [Stack Management](./Usage/Stacks)
-  - [Image Management](./Usage/Images)
-  - [Virtual Desktops](./Usage/VDI)
-  - [Remote Access](./Usage/Gateway)
+  - [Stack Management](./Stacks)
+  - [Image Management](./Images)
+  - [Virtual Desktops](./VDI)
+  - [Remote Access](./Gateway)
 
 [Development](./Development)
-  - [Create Stack Templates](./Development/Templates)
-  - [Taisun Development](./Development/Taisun)
-  - [Development Containers](./Development/YourApp)
+  - [Create Stack Templates](./Templates)
+  - [Taisun Development](./Taisundev)
+  - [Development Containers](./YourApp)
 
 ### QuickStart (Linux)
 
