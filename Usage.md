@@ -4,4 +4,3 @@
 
 [Remote Access](./Gateway)
 
-[Container Management](./Containers)
