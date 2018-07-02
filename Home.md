@@ -27,31 +27,11 @@ Taisun is an application for a Docker enabled device with an emphasis on providi
 On a Docker enabled host run the following command from cli:
 ```
 sudo docker run --name taisun -d \
+--restart always \
 -p 3000:3000 \
 -v /var/run/docker.sock:/var/run/docker.sock \
---restart always \
 taisun/webapp:latest
 ```
 Taisun will be available by accessing: 
 
 http://localhost:3000
-
-#### Developers: 
-
-On a Docker enabled host run the following command from cli:
-```
-sudo docker run --name taisun -d \
--p 3000:3000 \
--p 8000:8000 \
--v /var/run/docker.sock:/var/run/docker.sock \
-taisun/webapp:latest.dev
-```
-Taisun will be available by accessing: 
-
-http://localhost:3000
-
-There is also a web based IDE using Cloud9 Core https://github.com/c9/core running on: 
-
-http://localhost:8000
-
-This can be used for making custom modifications of the project and committing pull requests. 
