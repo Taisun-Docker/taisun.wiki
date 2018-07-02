@@ -27,7 +27,7 @@ Taisun is an application for a Docker enabled device with an emphasis on providi
 On a Docker enabled host run the following command from cli:
 ```
 sudo docker run --name taisun -d \
--p 3000:80 \
+-p 3000:3000 \
 -v /var/run/docker.sock:/var/run/docker.sock \
 --restart always \
 taisun/webapp:latest
@@ -41,7 +41,7 @@ http://localhost:3000
 On a Docker enabled host run the following command from cli:
 ```
 sudo docker run --name taisun -d \
--p 3000:80 \
+-p 3000:3000 \
 -p 8000:8000 \
 -v /var/run/docker.sock:/var/run/docker.sock \
 taisun/webapp:latest.dev
