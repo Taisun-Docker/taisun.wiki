@@ -25,7 +25,7 @@ After a reboot again run "Docker for Windows" from your desktop.
 Once running open up a PowerShell window and execute the following command: 
 
 ```
-docker run --name taisun -d -p 3000:80 -v /var/run/docker.sock:/var/run/docker.sock taisun/webapp:latest
+docker run --name taisun -d -p 3000:3000 -v /var/run/docker.sock:/var/run/docker.sock linuxserver/taisun:latest
 ```
 
 The Taisun application will be accessible at: 
@@ -64,7 +64,7 @@ When Installation is complete open the QuickStart Terminal on your Desktop:
 Paste the following command in this terminal:
 
 ```
-docker run --name taisun -d -p 3000:80 -v /var/run/docker.sock:/var/run/docker.sock taisun/webapp:latest
+docker run --name taisun -d -p 3000:3000 -v /var/run/docker.sock:/var/run/docker.sock linuxserver/taisun:latest
 ```
 
 You should see a UUID as an output: 
