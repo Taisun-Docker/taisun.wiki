@@ -91,7 +91,7 @@ sudo docker run --name taisun -d \
 -p 3000:80 \
 -v /var/run/docker.sock:/var/run/docker.sock \
 --restart always \
-taisun/webapp:latest
+linuxserver/taisun:latest
 ```
 
 Substitute port 3000 with any port you want, the application runs inside the Docker container on port 80. 
