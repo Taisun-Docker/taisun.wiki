@@ -8,11 +8,9 @@ http://taisun.io
 
 The first step to contributing code to the project is insuring there is an issue open and accepted for the potential commit. You can see current issues here: 
 
-https://gitlab.com/thelamer/taisun/issues
+https://github.com/Taisun-Docker/taisun/issues
 
-Once an issue has been created go ahead and fork the repository: 
-
-https://gitlab.com/thelamer/taisun/forks/new
+Once an issue has been created go ahead and fork the repository on Github.
 
 Now you need to submit a change, the Taisun project provides a container specifically for this. To run one simply execute: 
 
@@ -35,7 +33,7 @@ When you first access the development interface you will be greeted with a login
 Once you are in the Cloud9 interface in your terminal on the bottom you will want to start tailing the nodemon output with: 
 
 ```
-tail -f /root/Taisun.log
+tail -f /applogs/app.log 
 ```
 
 Now whenever you make code changes the current node output will be seen here. 
@@ -47,7 +45,7 @@ In order to tie this into your repo we need to change the remote away from the m
 ```
 git checkout master
 git config --global user.email "youremailhere"
-git remote set-url origin https://gitlab.com/Taisun-test/taisun.git
+git remote set-url origin https://github.com/<youruser>/taisun.git
 ```
 
 With the examples above swap out for your email and your forked project URL. 
@@ -61,18 +59,18 @@ In the above image we changed the README.md file and here is the sequence of com
 ```
 root@47b6378ead89:/usr/src/Taisun# git add .
 root@47b6378ead89:/usr/src/Taisun# git commit -m '#70 adding test line to the readme'
-To Commit Please enter your gitlab username:taisun-test
+To Commit Please enter your github username:taisun-test
 [master e769293] #70 adding test line to the readme
  1 file changed, 2 insertions(+)
 root@47b6378ead89:/usr/src/Taisun# git push origin master 
-Username for 'https://gitlab.com': taisun-test
-Password for 'https://taisun-test@gitlab.com': 
+Username for 'https://github.com': taisun-test
+Password for 'https://taisun-test@github.com': 
 Counting objects: 3, done.
 Delta compression using up to 8 threads.
 Compressing objects: 100% (3/3), done.
 Writing objects: 100% (3/3), 326 bytes | 0 bytes/s, done.
 Total 3 (delta 2), reused 0 (delta 0)
-To https://gitlab.com/Taisun-test/taisun.git
+To https://github.com/Taisun-test/taisun.git
    07e9da8..e769293  master -> master
 ```
 
