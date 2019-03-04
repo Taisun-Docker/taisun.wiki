@@ -88,7 +88,7 @@ The Taisun application runs inside of a Docker container so you will simply need
 
 ```
 sudo docker run --name taisun -d \
--p 3000:80 \
+-p 3000:3000 \
 -v /var/run/docker.sock:/var/run/docker.sock \
 --restart always \
 linuxserver/taisun:latest
