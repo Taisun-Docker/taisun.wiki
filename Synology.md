@@ -38,10 +38,12 @@ Once connected you will be prompted for your username and password. Enter the sa
 Once logged in run the following command to start a Taisun Container: 
 
 ```
-sudo docker run --name taisun -d \
--p 3000:3000 \
--v /var/run/docker.sock:/var/run/docker.sock \
-linuxserver/taisun:latest
+sudo docker run -d \
+  --name=taisun \
+  -p 3000:3000 \
+  -v /var/run/docker.sock:/var/run/docker.sock \
+  --restart unless-stopped \
+  linuxserver/taisun
 ```
 You will be prompted for a password , enter your DSM password here. 
 
