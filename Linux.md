@@ -94,6 +94,23 @@ sudo docker run --name taisun -d \
 linuxserver/taisun:latest
 ```
 
+Here is an example for running with Docker Compose: 
+
+```
+version: '3.7'
+
+services:
+  taisun:
+    image: linuxserver/taisun
+    container_name: taisun
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    ports:
+      - 3000:3000
+    network_mode: bridge
+    restart: unless-stopped
+```
+
 Substitute port 3000 with any port you want, the application runs inside the Docker container on port 80. 
 
 Taisun can be accessed from:
